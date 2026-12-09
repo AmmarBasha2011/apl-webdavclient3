@@ -1,20 +1,20 @@
 {
-  "name": "webdavclient3",
-  "package": "webdavclient3",
-  "version": "1.0.0",
-  "title": "مكتبة webdavclient3 — مكتبة webdav3 للغة APL للغة APL",
-  "description": "مكتبة webdav3 للغة APL. كلمات عربية للغة APL تلف حزمة webdav3.",
-  "entry": "webdavclient3_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "webdavclient3"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "webdavclient3"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-webdavclient3"
+ "name": "webdavclient3",
+ "package": "webdavclient3",
+ "version": "1.0.0",
+ "title": "مكتبة webdavclient3 للغة APL",
+ "description": "مكتبة webdav3 للغة APL. كلمات عربية للغة APL تلف حزمة webdav3.",
+ "entry": "webdavclient3_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "webdavclient3"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "webdavclient3"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-webdavclient3"
 }
